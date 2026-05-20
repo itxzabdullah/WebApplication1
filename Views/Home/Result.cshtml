@@ -1,0 +1,13 @@
+﻿@{
+    ViewBag.Title = "Your Analysis";
+}
+
+<div class="container text-center" style="margin-top: 50px;">
+    <div class="panel panel-default" style="display: inline-block; max-width: 600px; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05);">
+        <h2 class="text-primary">@ViewBag.ResultTitle</h2>
+        <hr />
+        <p class="lead" style="font-size: 1.2em; line-height: 1.6;">@ViewBag.ResultDescription</p>
+        <br />
+        <a href="@Url.Action("Index", "Home")" class="btn btn-default">Take Test Again</a>
+    </div>
+</div>

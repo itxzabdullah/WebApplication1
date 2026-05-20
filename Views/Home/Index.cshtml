@@ -1,0 +1,37 @@
+﻿@{
+    ViewBag.Title = "Personality Test";
+}
+
+<div class="jumbotron text-center" style="background-color: #f5f5f5; padding: 30px; border-radius: 8px;">
+    <h2>What do you see first?</h2>
+    <p class="lead">Look at the choice below and pick the option that catches your eye first to reveal your trait.</p>
+</div>
+
+<div class="row text-center">
+    <div class="col-md-6">
+        <div class="thumbnail" style="padding: 15px; border: 1px solid #ddd; border-radius: 4px;">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400" alt="Option A" style="width:100%; max-height:250px; object-fit:cover;">
+            <div class="caption" style="margin-top: 10px;">
+                <h3>Option A: The Ocean</h3>
+                @using (Html.BeginForm("Analyze", "Home", FormMethod.Post))
+                {
+                    <input type="hidden" name="choice" value="Ocean" />
+                    <button type="submit" class="btn btn-primary btn-block">I saw this first</button>
+                }
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="thumbnail" style="padding: 15px; border: 1px solid #ddd; border-radius: 4px;">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=400" alt="Option B" style="width:100%; max-height:250px; object-fit:cover;">
+            <div class="caption" style="margin-top: 10px;">
+                <h3>Option B: The Forest</h3>
+                @using (Html.BeginForm("Analyze", "Home", FormMethod.Post))
+                {
+                    <input type="hidden" name="choice" value="Forest" />
+                    <button type="submit" class="btn btn-success btn-block">I saw this first</button>
+                }
+            </div>
+        </div>
+    </div>
+</div>
