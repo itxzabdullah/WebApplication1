@@ -30,6 +30,12 @@ namespace WebApplication1.Controllers
                 resultDescription = "You are resilient, deeply connected to your roots, and find focus in nature and open-air environments. You prefer structured growth and solitude.";
             }
 
+            else if (choice == "Mountains")
+            {
+                resultTitle = "The High Achiever (Mountains)";
+                resultDescription = "You thrive on challenges, setting monumental goals, and maintaining a high vantage point of discipline and long-term authority.";
+            }
+
             ViewBag.ResultTitle = resultTitle;
             ViewBag.ResultDescription = resultDescription;
             return View("Result");
